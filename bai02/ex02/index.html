@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 02: Quảng cáo tour du lịch "Hành trình Trung Hoa"</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+      background-color: #f4f1e6;
+      padding: 20px;
+    }
+
+    /* Khung quảng cáo */
+    .banner {
+      max-width: 820px;
+      margin: 40px auto;
+      padding: 28px 36px;
+      background: linear-gradient(160deg, #c9a227, #a8861b);
+      color: #ffffff;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+      border-radius: 6px;
+    }
+
+    /* Tiêu đề */
+    .banner h1 {
+      font-size: 26px;
+      text-align: center;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+      margin-bottom: 18px;
+    }
+
+    /* Ảnh nổi bên phải */
+    .anh-noi {
+      float: right;
+      width: 260px;
+      border: 3px solid rgba(255, 255, 255, 0.85);
+      border-radius: 4px;
+      margin: 0 0 14px 18px;
+    }
+
+    .banner p {
+      text-align: justify;
+      font-size: 15px;
+      line-height: 1.55;
+      margin-bottom: 14px;
+    }
+
+    .banner p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Thích ứng màn hình nhỏ */
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+      }
+
+      .banner {
+        margin: 20px auto;
+        padding: 20px;
+      }
+
+      .banner h1 {
+        font-size: 22px;
+      }
+
+      .anh-noi {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 260px;
+        margin: 0 auto 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="banner">
+    <h1>“Bất đáo Trường Thành phi hảo hán”…</h1>
+    <img class="anh-noi" src="Anh/Bai02/greatwall.jpg" alt="Vạn Lý Trường Thành">
+    <p>Công ty du lịch Hoàn Mỹ giới thiệu hành trình khám phá Trung Hoa: chinh phục Vạn Lý Trường Thành, ghé Thập Tam Lăng, tham quan Cung Điện Mùa Hè – nơi Từ Hy Thái Hậu cho “đào hồ, đắp núi, xây chùa”.</p>
+    <p>Du khách còn được dạo quảng trường Thiên An Môn, chiêm ngưỡng Cố Cung, thưởng thức vịt quay Bắc Kinh. Tiếp đó là Thượng Hải với vườn Dự Viên và khu lầu Vạn Quốc bên bến sông Hoàng Phố.</p>
+    <p>Hành trình khép lại ở Hàng Châu – nơi có sự tích “cầu gãy mà không gãy” gắn với chuyện Lương Sơn Bá – Chúc Anh Đài, cùng thiên đường mua sắm ngọc trai quý hiếm.</p>
+  </article>
+</body>
+</html>
