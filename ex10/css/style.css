@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 16px;
+}
+
+/* Khối biểu mẫu chính */
+.the-form {
+  width: 660px;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Phần đầu biểu mẫu */
+.the-form header {
+  background: #0f766e;
+  color: #ffffff;
+  padding: 20px 26px;
+}
+
+.the-form header h1 {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.the-form header p {
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+/* Nội dung biểu mẫu */
+.the-form form {
+  padding: 20px 26px 26px;
+}
+
+/* Dòng 2 cột cho các trường ngắn */
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+/* Nhãn và ô nhập */
+.truong label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.truong input,
+.truong select,
+.truong textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #1f2937;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  outline: none;
+}
+
+.truong input:focus,
+.truong select:focus,
+.truong textarea:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+.truong textarea {
+  resize: vertical;
+}
+
+/* Dòng đồng ý nhận email */
+.dong-dong-y {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.dong-dong-y input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #0f766e;
+  cursor: pointer;
+}
+
+.dong-dong-y label {
+  font-size: 13px;
+  color: #4b5563;
+  cursor: pointer;
+}
+
+/* Các nút bấm */
+.nut-bam {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.nut-bam button {
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.nut-gui {
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.nut-nhap-lai {
+  background: #e2e8f0;
+  color: #334155;
+}

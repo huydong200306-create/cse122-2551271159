@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 10 - Biểu mẫu liên hệ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <article class="the-form">
+    <header>
+      <h1>Liên hệ với chúng tôi</h1>
+      <p>Vui lòng điền thông tin bên dưới, chúng tôi sẽ phản hồi trong 24 giờ.</p>
+    </header>
+
+    <form action="#" method="post">
+      <div class="dong-2-cot">
+        <div class="truong">
+          <label for="hoten">Họ và tên</label>
+          <input type="text" id="hoten" name="hoten" value="Nguyễn Văn An">
+        </div>
+        <div class="truong">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" value="an.nv@dtu.edu.vn">
+        </div>
+      </div>
+
+      <div class="dong-2-cot">
+        <div class="truong">
+          <label for="dienthoai">Số điện thoại</label>
+          <input type="tel" id="dienthoai" name="dienthoai" value="0987 654 321">
+        </div>
+        <div class="truong">
+          <label for="chude">Chủ đề</label>
+          <select id="chude" name="chude">
+            <option>Hỏi về khoá học</option>
+            <option>Hỗ trợ kỹ thuật</option>
+            <option>Khác</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="truong">
+        <label for="noidung">Nội dung</label>
+        <textarea id="noidung" name="noidung" rows="4">Em muốn hỏi về lịch nộp bài tập môn Lập trình Web ạ.</textarea>
+      </div>
+
+      <div class="dong-dong-y">
+        <input type="checkbox" id="dongy" name="dongy" checked>
+        <label for="dongy">Tôi đồng ý nhận email phản hồi.</label>
+      </div>
+
+      <div class="nut-bam">
+        <button type="submit" class="nut-gui">Gửi liên hệ</button>
+        <button type="reset" class="nut-nhap-lai">Nhập lại</button>
+      </div>
+    </form>
+  </article>
+</body>
+</html>
