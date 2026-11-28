@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+}
+
+.bai-viet {
+    width: 820px;
+    max-width: 92%;
+    padding: 28px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    box-sizing: border-box;
+}
+
+.bai-viet h1 {
+    color: #0b3d5c;
+    text-align: center;
+}
+
+.sapo {
+    background-color: #0b3d5c;
+    color: #FFFFFF;
+    font-style: italic;
+    padding: 14px 18px;
+    border-radius: 6px;
+}
+
+.than-bai {
+    text-align: justify;
+}
+
+p.than-bai::first-letter {
+    color: #0b3d5c;
+    font-size: 3rem;
+    font-weight: bold;
+    float: left;
+    line-height: 0.85;
+    padding: 0.1rem 0.4rem 0 0;
+}
+
+.anh-noi {
+    width: 300px;
+    max-width: 45%;
+    float: right;
+    margin: 0 0 12px 18px;
+    border-radius: 10px;
+}
