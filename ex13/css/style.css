@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+}
+
+.khung-bai {
+    width: 420px;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+.khung-dong-ho {
+    background: #000000;
+    border-radius: 10px;
+    padding: 14px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+}
+
+.khung-dong-ho img {
+    height: 56px;
+    width: auto;
+    display: block;
+}
+
+.loi-chao {
+    color: #c62828;
+    font-size: 26px;
+    font-weight: bold;
+    margin: 16px 0 0;
+}
