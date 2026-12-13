@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 12 - Ứng dụng in lịch tờ theo Ngày - Tháng - Năm</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="khung-bai">
+        <div class="to-lich" id="ket-qua">
+            <div class="nam" id="hien-nam">2026</div>
+            <div class="thang" id="hien-thang">Tháng 12</div>
+            <div class="ngay" id="hien-ngay">24</div>
+            <div class="thu" id="hien-thu">Thứ Năm</div>
+        </div>
+        <p class="chao" id="loi-chao">Chào buổi sáng!</p>
+        <form id="form-lich">
+            <label for="ngay">Ngày</label>
+            <input type="number" id="ngay" value="24" min="1" max="31">
+            <label for="thang">Tháng</label>
+            <input type="number" id="thang" value="12" min="1" max="12">
+            <label for="nam">Năm</label>
+            <input type="number" id="nam" value="2026" min="1">
+            <button type="submit">In lịch</button>
+        </form>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
