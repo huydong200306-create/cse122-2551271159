@@ -1,0 +1,136 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+}
+
+.ung-dung {
+    width: 600px;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    background: #6d28d9;
+    color: #ffffff;
+    padding: 18px 24px;
+}
+
+header h1 {
+    margin: 0 0 6px;
+    font-size: 22px;
+}
+
+header p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.thanh-nhap {
+    display: flex;
+    gap: 10px;
+    padding: 16px 24px;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.thanh-nhap input {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.thanh-nhap button {
+    background: #6d28d9;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.danh-sach {
+    list-style: none;
+    margin: 0;
+    padding: 0 24px;
+}
+
+.danh-sach li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px dashed #ede9fe;
+    cursor: pointer;
+}
+
+.danh-sach li:last-child {
+    border-bottom: none;
+}
+
+.o-kiem {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #6d28d9;
+    border-radius: 6px;
+    flex: none;
+    position: relative;
+}
+
+li.done .o-kiem {
+    background: #6d28d9;
+}
+
+li.done .o-kiem::after {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 2px;
+    width: 5px;
+    height: 10px;
+    border: solid #ffffff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.ten-viec {
+    flex: 1;
+    font-size: 15px;
+    color: #111827;
+}
+
+li.done .ten-viec {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+.nut-xoa {
+    background: #fee2e2;
+    color: #991c1c;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 13px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.chan-trang {
+    margin: 0;
+    padding: 12px 24px 16px;
+    font-size: 13px;
+    color: #6b7280;
+}
