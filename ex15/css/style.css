@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.may-tinh {
+    width: 320px;
+    background: #111827;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+    background: #022c22;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    text-align: right;
+    font-family: "Courier New", monospace;
+    color: #4ade80;
+}
+
+.phep-tinh {
+    min-height: 22px;
+    font-size: 16px;
+    opacity: 0.85;
+    word-break: break-all;
+}
+
+.ket-qua {
+    font-size: 34px;
+    font-weight: bold;
+    word-break: break-all;
+}
+
+.ban-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.nut {
+    border: none;
+    border-radius: 8px;
+    padding: 16px 0;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: inherit;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.nut:hover {
+    filter: brightness(1.15);
+}
+
+.nut.so {
+    background: #25313f;
+}
+
+.nut.phep-tinh {
+    background: #0d6efd;
+}
+
+.nut.chuc-nang {
+    background: #dc2626;
+}
+
+.nut.bang {
+    background: #16a34a;
+}
+
+.nut-0 {
+    grid-column: span 2;
+}
