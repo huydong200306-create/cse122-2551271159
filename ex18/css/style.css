@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #fafafa;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+  padding: 30px 15px;
+}
+
+.bai-viet {
+  max-width: 960px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  color: #E65100;
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0 0 24px;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.cot-bai p {
+  margin: 0 0 16px;
+  text-align: justify;
+}
+
+.cot-bai p:first-of-type::first-letter {
+  float: left;
+  font-size: 3em;
+  font-weight: 700;
+  line-height: 1;
+  color: #E65100;
+  padding-right: 8px;
+}
+
+.cot-bai img {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.hop-phu {
+  margin-top: 28px;
+  border: 2px solid #2E7D32;
+  background: #f4fbf4;
+  border-radius: 8px;
+  padding: 20px 24px;
+}
+
+.hop-phu h2 {
+  color: #2E7D32;
+  font-style: italic;
+  font-size: 22px;
+  margin: 0 0 14px;
+}
+
+.hop-phu ul {
+  column-count: 2;
+  column-gap: 32px;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.hop-phu li {
+  margin-bottom: 8px;
+  break-inside: avoid;
+}
+
+@media (max-width: 700px) {
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
+
+  .hop-phu ul {
+    column-count: 1;
+  }
+}
